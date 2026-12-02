@@ -8,8 +8,8 @@
 
 <br/><br/>
 
-<a href="https://aplosec.si"><img src="https://img.shields.io/badge/aplosec.si-FF5A36?style=for-the-badge&logo=googlechrome&logoColor=0a0a0b" /></a>
-<a href="https://aplosai.com"><img src="https://img.shields.io/badge/aplosai.com-1A1A1D?style=for-the-badge&logo=googlechrome&logoColor=FF5A36" /></a>
+<a href="https://aplosec.si"><img src="https://img.shields.io/badge/aplosec.si-FF5A36?style=for-the-badge" /></a>
+<a href="https://aplosai.com"><img src="https://img.shields.io/badge/aplosai.com-1A1A1D?style=for-the-badge" /></a>
 
 <br/>
 
