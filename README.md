@@ -75,12 +75,7 @@ Full list: [aplosec.si](https://aplosec.si)
 
 ## `// 03. Stack`
 
-![TypeScript](https://img.shields.io/badge/TypeScript-1A1A1D?style=flat-square&logo=typescript&logoColor=FF5A36)
-![Node.js](https://img.shields.io/badge/Node.js-1A1A1D?style=flat-square&logo=nodedotjs&logoColor=FF5A36)
-![Next.js](https://img.shields.io/badge/Next.js-1A1A1D?style=flat-square&logo=nextdotjs&logoColor=FF5A36)
-![Python](https://img.shields.io/badge/Python-1A1A1D?style=flat-square&logo=python&logoColor=FF5A36)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-1A1A1D?style=flat-square&logo=cloudflare&logoColor=FF5A36)
-![React Native](https://img.shields.io/badge/React%20Native-1A1A1D?style=flat-square&logo=react&logoColor=FF5A36)
+Whatever the target is written in. Findings so far span JavaScript and TypeScript, Python, Go, PHP, Ruby, C#, Java, Rust and C/C++.
 
 <br/>
 
