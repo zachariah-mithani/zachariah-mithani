@@ -73,10 +73,6 @@ Full list: [aplosec.si](https://aplosec.si)
 
 <br/>
 
-## `// 03. Stack`
-
-Whatever the target is written in. Findings so far span JavaScript and TypeScript, Python, Go, PHP, Ruby, C#, Java, Rust and C/C++.
-
 <br/>
 
 <div align="center">
