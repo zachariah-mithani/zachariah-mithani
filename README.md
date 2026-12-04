@@ -13,7 +13,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/CVEs-350-FF5A36?style=flat-square&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/CVEs-351-FF5A36?style=flat-square&labelColor=0a0a0b" />
 <img src="https://img.shields.io/badge/Based-USA-FF5A36?style=flat-square&labelColor=0a0a0b" />
 <img src="https://komarev.com/ghpvc/?username=zachariah-mithani&label=Views&color=ff5a36&style=flat-square&labelColor=0a0a0b" />
 
@@ -50,7 +50,7 @@ AploSec boots an app, attacks it with real requests, and reports only what it pr
 
 ## `// 02. Security Research`
 
-Vulnerabilities found and disclosed to maintainers. 350 published CVE records credit me. A selection that is fixed upstream:
+Vulnerabilities found and disclosed to maintainers. 351 published CVE records credit me. A selection that is fixed upstream:
 
 | ID | Target | Type | Fixed in |
 | :-- | :-- | :-- | :-- |
