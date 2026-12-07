@@ -13,7 +13,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/CVEs-402-FF5A36?style=flat-square&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/CVEs-430-FF5A36?style=flat-square&labelColor=0a0a0b" />
 <img src="https://img.shields.io/badge/Based-USA-FF5A36?style=flat-square&labelColor=0a0a0b" />
 <img src="https://komarev.com/ghpvc/?username=zachariah-mithani&label=Views&color=ff5a36&style=flat-square&labelColor=0a0a0b" />
 
@@ -50,7 +50,7 @@ AploSec boots an app, attacks it with real requests, and reports only what it pr
 
 ## `// 02. Security Research`
 
-Vulnerabilities found and disclosed to maintainers. 402 published CVE records credit me. A selection that is fixed upstream:
+Vulnerabilities found and disclosed to maintainers. 430 published CVE records credit me. A selection that is fixed upstream:
 
 | ID | Target | Type | Fixed in |
 | :-- | :-- | :-- | :-- |
@@ -65,6 +65,7 @@ Vulnerabilities found and disclosed to maintainers. 402 published CVE records cr
 | [**CVE-2026-115752**](https://www.cve.org/CVERecord?id=CVE-2026-115752) | Signal K Server | SSRF via App Store `appIcon` | `2.34.0` |
 | [**CVE-2026-122234**](https://www.cve.org/CVERecord?id=CVE-2026-122234) | `jsondiffpatch` | XSS in HTML formatters | `0.7.7` |
 | [**CVE-2026-114665**](https://www.cve.org/CVERecord?id=CVE-2026-114665) | Goploy | Symlink-following arbitrary file read | `1.18.1` |
+| [**CVE-2026-145808**](https://www.cve.org/CVERecord?id=CVE-2026-145808) | `transformers` | Model pin bypass via `/load_model` | `5.25.0` |
 | [**CVE-2026-140423**](https://www.cve.org/CVERecord?id=CVE-2026-140423) | Haraka | Authentication-Results header injection via SMTP AUTH username | `3.4.2` |
 | [**CVE-2026-110634**](https://www.cve.org/CVERecord?id=CVE-2026-110634) | `git-diff` | OS command injection | `2.0.7` |
 | [**CVE-2026-110635**](https://www.cve.org/CVERecord?id=CVE-2026-110635) | `webp-converter` | OS command injection | `3.0.0` |
