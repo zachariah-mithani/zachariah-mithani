@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0b,55:5a1f10,100:ff5a36&height=240&section=header&text=Zachariah%20Mithani&fontSize=60&fontColor=fff1ec&fontAlignY=36&desc=%2F%2F%20security%20research%20%C2%B7%20AploSec&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Zachariah Mithani" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0b,55:5a1f10,100:ff5a36&height=240&section=header&text=Zachariah%20Mithani&fontSize=60&fontColor=fff1ec&fontAlignY=36&desc=%2F%2F%20security-focused%20AI%20systems&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Zachariah Mithani" />
 
 <a href="https://aplosec.si">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=FF5A36&center=true&vCenter=true&width=640&lines=Security+Researcher+%C2%B7+CVE+Hunter;Founder+%40+AploSec;Making+AI-built+apps+ship+secure" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=FF5A36&center=true&vCenter=true&width=640&lines=Security-focused+AI+systems+builder;Founder+%40+AploSec;Making+AI-built+apps+ship+secure" alt="typing" />
 </a>
 
 <br/><br/>
@@ -28,7 +28,7 @@
 └─$ whoami --verbose
 
   name         Zachariah Mithani
-  role         Founder, security researcher
+  role         Founder, security-focused AI systems builder
   building     AploSec: proof-by-execution security for AI coding agents
   also         Aplos AI (automation for small businesses)
   based        USA
