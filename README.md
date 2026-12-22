@@ -13,7 +13,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/CVEs-635-FF5A36?style=flat-square&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/CVEs-667-FF5A36?style=flat-square&labelColor=0a0a0b" />
 <img src="https://img.shields.io/badge/Based-USA-FF5A36?style=flat-square&labelColor=0a0a0b" />
 <img src="https://komarev.com/ghpvc/?username=zachariah-mithani&label=Views&color=ff5a36&style=flat-square&labelColor=0a0a0b" />
 
@@ -50,7 +50,7 @@ AploSec boots an app, attacks it with real requests, and reports only what it pr
 
 ## `// 02. Security Research`
 
-Vulnerabilities found and disclosed to maintainers. I have public credit for 635 published CVEs as of December 18, 2026, after deduplicating the [AploSec disclosure ledger](https://aplosec.si/disclosures/), the [researcher index](https://cve.dottorbox.it/en/cve-researchers-leaderboard/zachariah-mithani), and newly published CVE records. A selection that is fixed upstream:
+Vulnerabilities found and disclosed to maintainers. I have public credit for 667 published CVEs as of December 22, 2026, after deduplicating the [AploSec disclosure ledger](https://aplosec.si/disclosures/), the [researcher index](https://cve.dottorbox.it/en/cve-researchers-leaderboard/zachariah-mithani), and newly published CVE records. A selection that is fixed upstream:
 
 | ID | Target | Type | Fixed in |
 | :-- | :-- | :-- | :-- |
